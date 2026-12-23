@@ -35,16 +35,17 @@ Adaylar, sağlanan veri setleri üzerinden model eğitimi ve hedef tespit sistem
 
 ## Repository Yapısı
 
-```
-Target-Tracking-Challenge/
-├── hedef-drone.jpeg
-├── hedef_hizalama/
-│   ├── targeting_system/
-│   ├── dashboard/
-│   ├── mcu/
-│   └── yolo/
-└── README.md
-```
+| Bileşen | Belge |
+| --- | --- |
+| Arayüz | [Dashboard](hedef_hizalama/dashboard/README.md) |
+| Mikrodenetleyici | [MCU](hedef_hizalama/mcu/README.md) |
+| Görüntü işleme | [Python modülü](hedef_hizalama/targeting_system/README.md) |
+| Model belgeleri | [YOLO](hedef_hizalama/yolo/README.md) |
+| Veri kaynakları | [Veri setleri](hedef_hizalama/yolo/dataset/README.md) |
+
+Model ağırlıkları ve veri setlerinin kendisi bu sürüme dahil değildir.
+
+
 
 **hedef_hizalama/targeting_system/** – Laptop üzerinde çalışan hedef tespit, konum hesaplama, otonom hizalama ve UART haberleşmesi.
 

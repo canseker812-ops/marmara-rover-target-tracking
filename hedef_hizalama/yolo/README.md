@@ -6,7 +6,7 @@ Bu modül, Marmara Rover Otonom Takip Sistemi'nin görsel algılama yeteneğini 
 - **Model Mimarisi:** YOLO11n (Nano)
 - **Kullanılan Veri Seti:** PARS Dataset V2
 - **Başarı Metriği:** 0.992 mAP50
-- **Ağırlık Dosyası:** `best.pt`
+- **Ağırlık Dosyası:** `best.pt` (depoya dahil değildir)
 
 ## 🚀 Çalışma Mantığı
 Kameradan alınan anlık BGR formatındaki görüntü kareleri modele beslenir. Model, hedef nesnenin görüntü üzerindeki koordinatlarını (Bounding Box - Merkez X, Merkez Y) milisaniyeler içinde çıkararak Targeting System'e (Hedefleme Sistemine) aktarır.
